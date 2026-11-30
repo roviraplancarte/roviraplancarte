@@ -85,10 +85,16 @@ I'm a data-driven leader with 7 years of experience in progressive roles in appl
 ### AdTech & Analytics Senior Consultant - LLYC (2025-Present)
 Incrementality, marketing mix modeling and statistics for the AdTech team. Measurement and data engineering on Google Cloud, and AI product engineering, including agents and MCP servers for ad platforms.
 
+**Internal Solutions:**
+- Internal AI and statistics platform: analysts connect data sources, run statistical models such as incrementality tests and get AI-generated insights, with role-based access (Python, GCP, Terraform, LLMs)
+- Conversational analytics API: answers natural-language questions over marketing data in the warehouse through per-project agents (Python, BigQuery, LLM agents)
+- News intelligence agent: monitors news feeds, filters what matters and turns it into short briefings (Python, RAG, LLMs, Cloud Run)
+
 **Key Skills:**
 - Incrementality & Marketing Mix Modeling
-- Measurement & Data Engineering (BigQuery)
-- AI Agents & MCP Servers on Google Cloud
+- LLM-powered data products (agents, RAG, MCP)
+- Cloud data engineering on GCP (BigQuery, Cloud Run, Terraform)
+- Secure, tested delivery (CI/CD, end-to-end tests, secrets management)
 
 ### Data Lead - Bahia 360 (2024-2025)
 Managing data team in charge of databases, dashboards, reporting and insights. Maintaining automatizations, ETLs, and creating data strategies for loyalty programs with brands such as:
