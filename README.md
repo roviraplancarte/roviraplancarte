@@ -82,6 +82,14 @@ I'm a data-driven leader with 7 years of experience in progressive roles in appl
 
 ## Professional Experience
 
+### AdTech & Analytics Senior Consultant - LLYC (2025-Present)
+Incrementality, marketing mix modeling and statistics for the AdTech team. Measurement and data engineering on Google Cloud, and AI product engineering, including agents and MCP servers for ad platforms.
+
+**Key Skills:**
+- Incrementality & Marketing Mix Modeling
+- Measurement & Data Engineering (BigQuery)
+- AI Agents & MCP Servers on Google Cloud
+
 ### Data Lead - Bahia 360 (2024-2025)
 Managing data team in charge of databases, dashboards, reporting and insights. Maintaining automatizations, ETLs, and creating data strategies for loyalty programs with brands such as:
 - PepsiCo, Caja Popular Mexicana, COMEX, INFONAVIT, Lilly and Bayer
