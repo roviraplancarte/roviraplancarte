@@ -1,11 +1,11 @@
 # Welcome, I'm Santiago Rovira Plancarte 👋
 
 ### Data Engineer | Data Scientist
-[![GitHub Streak](https://streak-stats.demolab.com?user=roviraplancarte&theme=highcontrast&border_radius=7&hide_border=true&exclude_days=Sun%2CSat&card_width=467)](#)
+[![GitHub Streak](https://streak-stats.demolab.com?user=roviraplancarte&theme=highcontrast&border_radius=7&hide_border=true&exclude_days=Sun%2CSat&card_width=467&v=2)](#)
 
 ## About Me
 
-I'm a data-driven leader with 4 years of experience in progressive roles in applied data for marketing, publicity, and loyalty industries. I'm passionate about 🤖 automation, 📊 data visualization, and 🔍 extracting actionable insights from complex datasets.
+I'm a data-driven leader with 7 years of experience in progressive roles in applied data for marketing, publicity, and loyalty industries. I'm passionate about 🤖 automation, 📊 data visualization, and 🔍 extracting actionable insights from complex datasets.
 
 🌿 I believe in continuous learning and staying updated with the latest data technologies.
 </br>
@@ -19,11 +19,13 @@ I'm a data-driven leader with 4 years of experience in progressive roles in appl
 <div align="left">
   <img src="https://skillicons.dev/icons?i=python" height="40" alt="python logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=sql" height="40" alt="sql logo"  />
+  <img src="icons/sql.svg" height="40" alt="sql logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=aws" height="40" alt="aws logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=gcp" height="40" alt="googlecloud logo"  />
+  <img width="12" />
+  <img src="icons/bigquery.svg" height="40" alt="bigquery logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
   <img width="12" />
@@ -33,25 +35,39 @@ I'm a data-driven leader with 4 years of experience in progressive roles in appl
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=spark" height="40" alt="spark logo"  />
+  <img src="icons/spark.svg" height="40" alt="spark logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=airflow" height="40" alt="airflow logo"  />
+  <img src="icons/airflow.svg" height="40" alt="airflow logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tableau" height="40" alt="tableau logo"  />
+  <img src="icons/tableau.svg" height="40" alt="tableau logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=powerbi" height="40" alt="powerbi logo"  />
+  <img src="icons/powerbi.svg" height="40" alt="powerbi logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=jupyter" height="40" alt="jupyter logo"  />
+  <img src="icons/lookerstudio.svg" height="40" alt="looker studio logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=pandas" height="40" alt="pandas logo"  />
+  <img src="icons/jupyter.svg" height="40" alt="jupyter logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=numpy" height="40" alt="numpy logo"  />
+  <img src="icons/streamlit.svg" height="40" alt="streamlit logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=scikit" height="40" alt="scikit logo"  />
+  <img src="icons/pandas.svg" height="40" alt="pandas logo"  />
+  <img width="12" />
+  <img src="icons/numpy.svg" height="40" alt="numpy logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=sklearn" height="40" alt="scikit logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=tensorflow" height="40" alt="tensorflow logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=pytorch" height="40" alt="pytorch logo"  />
+  <img width="12" />
+  <img src="icons/claude.svg" height="40" alt="claude logo"  />
+  <img width="12" />
+  <img src="icons/n8n.svg" height="40" alt="n8n logo"  />
+  <img width="12" />
+  <img src="icons/qgis.svg" height="40" alt="qgis logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=linux" height="40" alt="linux logo"  />
   <img width="12" />
